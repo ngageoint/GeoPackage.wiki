@@ -1,7 +1,3 @@
-<div class="wiki wiki-page">
-  <a name="The-Central-Repository"></a>
-<h1>The Central Repository<a href="https://redmine.devops.geointservices.io/projects/mobile-apps/wiki/The_Central_Repository#The-Central-Repository" class="wiki-anchor"></a></h1>
-
 
 <p>This page documents the steps required to get your artifact into <a href="http://search.maven.org/" class="external">The Central Repository</a> through <a href="http://central.sonatype.org/" class="external">Sonatype</a>.  The Sonatype guide is located <a href="http://central.sonatype.org/pages/ossrh-guide.html" class="external">here</a>.  Note that there is already an account set up for <strong>mil.nga</strong>, so you need to gain access to the existing project (instead of creating a new Sonatype project).</p>
 
@@ -135,4 +131,3 @@ signing.secretKeyRingFile=/Users/USER_NAME/.gnupg/secring.gpg
 </ul>
 
 <p>Update your pom.xml or build.gradle versions as needed so the next release is correct and doesn't override the version in the repository.</p>
-</div>
