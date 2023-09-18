@@ -13,6 +13,7 @@
 
 * [DGIWG Source](https://github.com/ngageoint/geopackage-java/tree/master/src/main/java/mil/nga/geopackage/dgiwg)
 * [DGIWG Tests](https://github.com/ngageoint/geopackage-java/tree/master/src/test/java/mil/nga/geopackage/dgiwg)
+* [SQLite Exec](#sqlite-exec-github)
 
 #### GeoPackage Example Generation
 
@@ -45,3 +46,7 @@
 ### JavaScript ([GitHub](https://github.com/ngageoint/geopackage-js))
 
 * Currently no explicit DGIWG support
+
+## SQLite Exec ([GitHub](https://github.com/ngageoint/geopackage-java/tree/master/script/sqlite-exec))
+
+SQL utility with additional built in GeoPackage functionality and DGIWG validation support.
