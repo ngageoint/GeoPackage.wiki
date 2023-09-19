@@ -44,7 +44,9 @@
 
 ## DGIWG Support
 
-### [Core Java](https://github.com/ngageoint/geopackage-core-java) - Used by Java and Android libraries
+### [Core Java](https://github.com/ngageoint/geopackage-core-java)
+
+_Used by Java and Android libraries, not stand-alone_
 
 * [DGIWG Source](https://github.com/ngageoint/geopackage-core-java/tree/master/src/main/java/mil/nga/geopackage/dgiwg)
 * [DGIWG Tests](https://github.com/ngageoint/geopackage-core-java/tree/master/src/test/java/mil/nga/geopackage/dgiwg)
