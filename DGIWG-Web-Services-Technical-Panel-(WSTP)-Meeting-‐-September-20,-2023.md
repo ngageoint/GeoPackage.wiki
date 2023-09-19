@@ -610,6 +610,16 @@ Passed DGIWG validation
 sql> 
 ```
 
+## Other Utilities
+
+### [Pretty](https://github.com/ngageoint/coordinate-reference-systems-java/tree/master/script/pretty)
+
+Parse OGC Coordinate Reference System Well-Known Text (1|2) and pretty print Coordinate Reference System Well-Known Text 2 and PROJ params
+
+### [Project](https://github.com/ngageoint/projections-java/tree/master/script/project)
+
+Performs coordinate transformations from a source projection to a target projection
+
 ## [DGIWG Example GeoPackage](https://github.com/ngageoint/GeoPackage/tree/master/docs/examples/java)
 
 Visualized using [MapCache Desktop](https://github.com/ngageoint/mapcache-electron)
