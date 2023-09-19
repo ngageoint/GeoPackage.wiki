@@ -663,6 +663,10 @@ sql>
 
 ## Other Utilities
 
+### [GeoPackage Viewer](https://ngageoint.github.io/geopackage-viewer-js/)
+
+Browser based GeoPackage viewer using GeoPackage JS
+
 ### [Pretty](https://github.com/ngageoint/coordinate-reference-systems-java/tree/master/script/pretty)
 
 Parse OGC Coordinate Reference System Well-Known Text (1|2) and pretty print Coordinate Reference System Well-Known Text 2 and PROJ params
