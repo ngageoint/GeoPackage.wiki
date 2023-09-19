@@ -8,18 +8,18 @@
 
 ### History
 
-* October 2014 - The NGA in collaboration with CACI (previously BIT Systems) started development as part of GEOINT Services on NRO's FADE contract
-* September 2015 - First release of GeoPackage Android, GeoPackage Java, and MapCache Android
-* October 2015 - First release of GeoPackage iOS and MapCache iOS
-* February 2017 - Split of GeoPackage Android Map (Google map libraries) from GeoPackage Android
-* April 2017 - First release of GeoPackage JS
-* March 2018 - Began certifying GeoPackage libraries with the Open Geospatial Consortium (OGC)
-* April 2019 - First release of MapCache Desktop
-* June 2019 - Began certifying GeoPackage libraries as reference implementations with the OGC
-* October 2019 - First MapCache Android Google Play Store and MapCache iOS App Store releases
-* April 2020 - NGA ODIN Contract sole-sourced to CACI
-* October 2021 - Began integrating DGIWG GeoPackage support into libraries
-* July 2023 - NGA ODIN follow-on Small Business Set Aside (SBSA) Contract awarded to Omni Federal with CACI as a teaming partner
+* `October 2014` - The NGA in collaboration with CACI (previously BIT Systems) started development as part of GEOINT Services on NRO's FADE contract
+* `September 2015` - First release of GeoPackage Android, GeoPackage Java, and MapCache Android
+* `October 2015` - First release of GeoPackage iOS and MapCache iOS
+* `February 2017` - Split of GeoPackage Android Map (Google map libraries) from GeoPackage Android
+* `April 2017` - First release of GeoPackage JS
+* `March 2018` - Began certifying GeoPackage libraries with the Open Geospatial Consortium (OGC)
+* `April 2019` - First release of MapCache Desktop
+* `June 2019` - Began certifying GeoPackage libraries as reference implementations with the OGC
+* `October 2019` - First MapCache Android Google Play Store and MapCache iOS App Store releases
+* `April 2020` - NGA ODIN Contract sole-sourced to CACI
+* `October 2021` - Began integrating DGIWG GeoPackage support into libraries
+* `July 2023` - NGA ODIN follow-on Small Business Set Aside (SBSA) Contract awarded to Omni Federal with CACI as a teaming partner
 
 ### Other Libraries
 
