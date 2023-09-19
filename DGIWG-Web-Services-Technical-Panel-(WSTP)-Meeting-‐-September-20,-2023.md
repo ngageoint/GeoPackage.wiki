@@ -46,7 +46,7 @@
 
 ### [JavaScript](https://github.com/ngageoint/geopackage-js)
 
-* Currently no explicit DGIWG support
+* Currently no direct DGIWG support
 
 ## [SQLite Exec](https://github.com/ngageoint/geopackage-java/tree/master/script/sqlite-exec)
 
