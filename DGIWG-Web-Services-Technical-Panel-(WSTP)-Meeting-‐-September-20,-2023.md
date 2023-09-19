@@ -611,6 +611,8 @@ sql>
 
 ## [DGIWG Example GeoPackage](https://github.com/ngageoint/GeoPackage/tree/master/docs/examples/java)
 
+Visualized using [MapCache Desktop](https://github.com/ngageoint/mapcache-electron)
+
 ![Screenshot 2023-09-19 at 6 41 38 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/39b40174-a2e4-4acb-8a1b-42a80991fd18)
 
 ![Screenshot 2023-09-19 at 6 50 28 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/0c89543e-5721-4dbc-bacc-c96e0fc507b7)
@@ -619,13 +621,19 @@ sql>
 
 ### Table Data
 
+Visualized using [DB Browser for SQLite](https://sqlitebrowser.org/)
+
 ![Screenshot 2023-09-19 at 6 16 34 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/9e6d37a3-f19a-41f5-81ef-9c9337db023d)
 
 ![Screenshot 2023-09-19 at 6 17 39 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/4b5c0016-fd99-439e-b9bc-cbd342e336ac)
 
+[Create Features Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L400)
+
 ![Screenshot 2023-09-19 at 6 17 57 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/88a618a5-0b5b-4a1d-9859-88f84aa07cc7)
 
 ![Screenshot 2023-09-19 at 6 18 25 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/bae9effc-cdce-4d66-b493-c7677dba328e)
+
+[Create Tiles Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L476)
 
 ![Screenshot 2023-09-19 at 6 19 14 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/048951d9-504c-42f1-9006-f97472e0eb92)
 
@@ -635,9 +643,19 @@ sql>
 
 ![Screenshot 2023-09-19 at 6 21 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/11befeea-2695-4128-a357-cd991414d453)
 
+[Create Features Metadata Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L571)
+
+[Create Tiles Metadata Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L609)
+
+[Create National Metadata Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L552)
+
 ![Screenshot 2023-09-19 at 6 22 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/96fe73e2-dee1-4f51-8073-3a3c3bfab57d)
 
 ![Screenshot 2023-09-19 at 6 22 25 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/a1fa8078-b00a-4850-a7be-3149d4eed085)
+
+[Create Related Tables Media Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L818)
+
+[Create Related Tables Tiles Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L912)
 
 ![Screenshot 2023-09-19 at 6 56 31 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/3246ba8e-c8ac-4675-b7a3-a02f7f686a43)
 
@@ -647,9 +665,13 @@ sql>
 
 ![Screenshot 2023-09-19 at 6 58 53 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/492543b1-753b-404b-a178-957abdf4d015)
 
+[Create Schema Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L644)
+
 ![Screenshot 2023-09-19 at 7 00 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/e376001a-e246-4f73-9ab8-a6d35d9b0d01)
 
 ![Screenshot 2023-09-19 at 7 00 51 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/258668f1-ba50-4814-a295-ca912d3836e5)
+
+[Create Coverage Data Extension Source](https://github.com/ngageoint/geopackage-java/blob/b068c2589e5b40014b74c352307b4c6434d22612/src/test/java/mil/nga/geopackage/dgiwg/DGIWGExample.java#L689)
 
 ![Screenshot 2023-09-19 at 7 03 38 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/cbb50c4f-fda4-4ea1-ab72-0204bb7d9a73)
 
