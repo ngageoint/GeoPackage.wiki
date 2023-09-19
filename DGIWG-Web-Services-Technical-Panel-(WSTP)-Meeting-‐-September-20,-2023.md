@@ -13,7 +13,7 @@
 
 * [DGIWG Source](https://github.com/ngageoint/geopackage-java/tree/master/src/main/java/mil/nga/geopackage/dgiwg)
 * [DGIWG Tests](https://github.com/ngageoint/geopackage-java/tree/master/src/test/java/mil/nga/geopackage/dgiwg)
-* [SQLite Exec](#sqlite-exec-github)
+* [SQLite Exec](#sqlite-exec)
 
 #### GeoPackage Example Generation
 
