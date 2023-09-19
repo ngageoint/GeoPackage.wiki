@@ -46,7 +46,9 @@
 
 ### [JavaScript](https://github.com/ngageoint/geopackage-js)
 
-* Currently no direct DGIWG support
+* Currently **no direct DGIWG support**, but can still be used to create a DGIWG complaint GeoPackage.
+* [GeoPackage Files](https://github.com/ngageoint/GeoPackage/tree/master/docs/examples/js)
+* [GeoPackage Example Source](https://github.com/ngageoint/geopackage-js/blob/master/test/testGeoPackageSamples.js)
 
 ## [SQLite Exec](https://github.com/ngageoint/geopackage-java/tree/master/script/sqlite-exec)
 
