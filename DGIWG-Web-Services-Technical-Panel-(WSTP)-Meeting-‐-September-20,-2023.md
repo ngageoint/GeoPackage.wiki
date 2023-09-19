@@ -1,7 +1,46 @@
-## NGA GeoPackage Libraries and Apps
-* [Website](https://ngageoint.github.io/GeoPackage/)
-* [GitHub](https://github.com/ngageoint/GeoPackage)
+## National Geospatial-Intelligence Agency (NGA) GeoPackage Libraries and Apps
+
+* Designed to be fully open source, spec compliant, and license friendly
+* [Landing Page](https://ngageoint.github.io/GeoPackage/)
+* [GeoPackage Libraries](https://github.com/ngageoint/GeoPackage#geopackage)
+* [MapCache App](https://github.com/ngageoint/GeoPackage#mapcache)
 * [OGC Certifications](https://portal.ogc.org/public_ogc/compliance/products_compliant2.php?org_match=US%20National%20Geospatial-Intelligence%20Agency%20(NGA))
+
+### History
+
+* October 2014 - The NGA in collaboration with CACI (previously BIT Systems) started development as part of GEOINT Services on NRO's FADE contract
+* September 2015 - First release of GeoPackage Android, GeoPackage Java, and MapCache Android
+* October 2015 - First release of GeoPackage iOS and MapCache iOS
+* February 2017 - Split of GeoPackage Android Map (Google map libraries) from GeoPackage Android
+* April 2017 - First release of GeoPackage JS
+* March 2018 - Began certifying GeoPackage libraries with the Open Geospatial Consortium (OGC)
+* April 2019 - First release of MapCache Desktop
+* June 2019 - Began certifying GeoPackage libraries as reference implementations with the OGC
+* October 2019 - First MapCache Android Google Play Store and MapCache iOS App Store releases
+* April 2020 - NGA ODIN Contract sole-sourced to CACI
+* October 2021 - Began integrating DGIWG GeoPackage support into libraries
+* July 2023 - NGA ODIN follow-on Small Business Set Aside (SBSA) Contract awarded to Omni Federal with CACI as a teaming partner
+
+### Other Libraries
+
+* [Simple Features](https://github.com/ngageoint/GeoPackage#simple-features) - Libraries based upon the [OGC Simple Feature Access](http://www.opengeospatial.org/standards/sfa) standard
+* [Projections](https://github.com/ngageoint/GeoPackage#projections) - Library for performing projection conversions between coordinates
+* [Coordinate Reference Systems](https://github.com/ngageoint/GeoPackage#coordinate-reference-systems) - Library implementation of the OGC [Geographic information — Well-known text representation of coordinate reference systems](http://docs.opengeospatial.org/is/18-010r7/18-010r7.html) specification
+* [TIFF](https://github.com/ngageoint/GeoPackage#tiff) - Library for reading and writing Tagged Image File Format files
+* [OGC API](https://github.com/ngageoint/GeoPackage#ogc-api) - Libraries based upon the [OGC API Specification](https://github.com/opengeospatial/oapi_common)
+* [Color](https://github.com/ngageoint/GeoPackage#color) - Library providing color representation with support for hex, RBG, arithmetic RBG, HSL, and integer colors
+* [Grid](https://github.com/ngageoint/GeoPackage#grid) (MGRS, GARS) - Libraries providing geospatial reference system grid functionality
+
+### Other Apps
+
+* [MAGE](https://github.com/ngageoint/mage) - Dynamic, secure, mobile situational awareness and field data collection platform
+  * [Android](https://github.com/ngageoint/mage-android)
+  * [iOS](https://github.com/ngageoint/mage-ios)
+  * [Server](https://github.com/ngageoint/mage-server)
+
+* [Marlin](https://github.com/ngageoint/marlin) - Maritime Safety Information application
+  * [Android](https://github.com/ngageoint/marlin-android)
+  * [iOS](https://github.com/ngageoint/marlin-ios)
 
 ## DGIWG Support
 
