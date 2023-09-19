@@ -1,4 +1,4 @@
-## NGA GeoPackage Libraries
+## NGA GeoPackage Libraries and Apps
 * [Website](https://ngageoint.github.io/GeoPackage/)
 * [GitHub](https://github.com/ngageoint/GeoPackage)
 
