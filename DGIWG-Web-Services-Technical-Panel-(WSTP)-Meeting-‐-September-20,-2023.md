@@ -608,3 +608,52 @@ Passed DGIWG validation
 
 sql> 
 ```
+
+## [DGIWG Example GeoPackage](https://github.com/ngageoint/GeoPackage/tree/master/docs/examples/java)
+
+![Screenshot 2023-09-19 at 6 41 38 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/39b40174-a2e4-4acb-8a1b-42a80991fd18)
+
+![Screenshot 2023-09-19 at 6 50 28 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/0c89543e-5721-4dbc-bacc-c96e0fc507b7)
+
+![Screenshot 2023-09-19 at 6 50 35 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/dda84c1d-894d-417a-aae9-9dea7f4b8f7c)
+
+### Table Data
+
+![Screenshot 2023-09-19 at 6 16 34 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/9e6d37a3-f19a-41f5-81ef-9c9337db023d)
+
+![Screenshot 2023-09-19 at 6 17 39 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/4b5c0016-fd99-439e-b9bc-cbd342e336ac)
+
+![Screenshot 2023-09-19 at 6 17 57 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/88a618a5-0b5b-4a1d-9859-88f84aa07cc7)
+
+![Screenshot 2023-09-19 at 6 18 25 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/bae9effc-cdce-4d66-b493-c7677dba328e)
+
+![Screenshot 2023-09-19 at 6 19 14 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/048951d9-504c-42f1-9006-f97472e0eb92)
+
+![Screenshot 2023-09-19 at 6 19 43 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/6e9988d2-8959-42f5-819c-0ad357bbe805)
+
+![Screenshot 2023-09-19 at 6 19 59 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/f06bd3ab-a1f2-4587-8f58-bbfc5ba1d891)
+
+![Screenshot 2023-09-19 at 6 21 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/11befeea-2695-4128-a357-cd991414d453)
+
+![Screenshot 2023-09-19 at 6 22 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/96fe73e2-dee1-4f51-8073-3a3c3bfab57d)
+
+![Screenshot 2023-09-19 at 6 22 25 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/a1fa8078-b00a-4850-a7be-3149d4eed085)
+
+![Screenshot 2023-09-19 at 6 56 31 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/3246ba8e-c8ac-4675-b7a3-a02f7f686a43)
+
+![Screenshot 2023-09-19 at 6 57 23 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/5bfdc4ba-99d3-4539-8b69-0b047e35e421)
+
+![Screenshot 2023-09-19 at 6 58 12 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/765aa168-f0af-4cf0-811f-d4ef0abc99fa)
+
+![Screenshot 2023-09-19 at 6 58 53 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/492543b1-753b-404b-a178-957abdf4d015)
+
+![Screenshot 2023-09-19 at 7 00 00 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/e376001a-e246-4f73-9ab8-a6d35d9b0d01)
+
+![Screenshot 2023-09-19 at 7 00 51 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/258668f1-ba50-4814-a295-ca912d3836e5)
+
+![Screenshot 2023-09-19 at 7 03 38 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/cbb50c4f-fda4-4ea1-ab72-0204bb7d9a73)
+
+![Screenshot 2023-09-19 at 7 04 14 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/2fea25c8-6649-4bf8-9084-12a76a6aa62c)
+
+![Screenshot 2023-09-19 at 7 04 48 AM](https://github.com/ngageoint/GeoPackage/assets/11667761/6223aec7-7e58-4abc-ab9f-4663fbd33e77)
+
