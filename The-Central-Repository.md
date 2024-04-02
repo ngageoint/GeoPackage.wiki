@@ -131,3 +131,37 @@ signing.secretKeyRingFile=/Users/USER_NAME/.gnupg/secring.gpg
 </ul>
 
 <p>Update your pom.xml or build.gradle versions as needed so the next release is correct and doesn't override the version in the repository.</p>
+
+<a name="Java-Libraries"></a>
+<h2>Java Libraries<a href="https://redmine.devops.geointservices.io/projects/mobile-apps/wiki/The_Central_Repository#Java-Libraries" class="wiki-anchor"></a></h2>
+
+Recommended steps for releasing a Java Maven repository
+
+* Update any dependencies needed in `pom.xml`
+* Update `CHANGELOG.md` with release version, URL, date, and changes made
+* Update `README.md` with new release version
+* Update `docs/index.html` with new release version
+* Verify build and run tests
+   * `mvn clean install`
+* Commit all changes to sub branch (such as `develop`)
+* Verify GitHub Actions workflows pass for sub branch
+* Merge sub branch to `master` branch
+* Verify GitHub Actions workflows pass for `master` branch
+* Publish the library
+   * `mvn clean deploy`
+* Update the Javadoc
+   * Grab the `<library>-<version>-javadoc.jar` from the deploy build or Maven Central Repository
+   * Replace the Javadoc under `docs/docs/api` and commit to `master`
+* Create a new GitHub release for the version using previous versions as a template
+   * Attach the Maven Central Repository artifacts to the release
+      * `<library>-<version>-javadoc.jar`
+      * `<library>-<version>-sources.jar`
+      * `<library>-<version>.jar`
+      * `<library>-<version>.pom`
+   * If the library has standalone jar(s), retrieve them from the GitHub Actions workflow and attach
+      * `<library>-<version>-standalone.jar`
+* Set up the next version
+   * Update the `pom.xml` next version
+   * Add the next version to `CHANGELOG.md`
+   * Commit to `master`
+   * Merge `master` down to development branch such as `develop`
