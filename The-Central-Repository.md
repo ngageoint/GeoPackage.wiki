@@ -158,8 +158,9 @@ Recommended steps for releasing a Java Maven repository
       * `<library>-<version>-sources.jar`
       * `<library>-<version>.jar`
       * `<library>-<version>.pom`
-   * If the library has standalone jar(s), retrieve them from the GitHub Actions workflow and attach
+   * If the library has standalone jar(s) and/or utilities, retrieve them from the GitHub Actions workflow and attach
       * `<library>-<version>-standalone.jar`
+      * `<name>.zip`
 * Set up the next version
    * Update the `pom.xml` next version
    * Add the next version to `CHANGELOG.md`
