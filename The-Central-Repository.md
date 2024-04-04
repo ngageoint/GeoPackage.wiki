@@ -166,3 +166,41 @@ Recommended steps for releasing a Java Maven repository
    * Add the next version to `CHANGELOG.md`
    * Commit to `master`
    * Merge `master` down to development branch such as `develop`
+
+<a name="Android-Libraries"></a>
+<h2>Android Libraries<a href="https://redmine.devops.geointservices.io/projects/mobile-apps/wiki/The_Central_Repository#Android-Libraries" class="wiki-anchor"></a></h2>
+
+Recommended steps for releasing an Android Maven repository
+
+* Update any dependencies needed in `build.gradle` and `<name>/build.gradle`
+* Update `CHANGELOG.md` with release version, URL, date, and changes made
+* Update `README.md` with new release version
+* Update `docs/index.html` with new release version
+* Verify build and run tests in Android Studio
+* Commit all changes to sub branch (such as `develop`)
+* Verify GitHub Actions workflows pass for sub branch
+* Merge sub branch to `master` branch
+* Verify GitHub Actions workflows pass for `master` branch
+* Publish the library
+   * Run the `publish` gradle task
+   * Log into [Sonatype](https://oss.sonatype.org/)
+   * Go to [Staging Repositories](https://oss.sonatype.org/#stagingRepositories) and `Refresh`
+   * View and `Close` the published repository
+   * Wait for the Repository to close and then `Release` it w/ `Automatically Drop` enabled
+* Update the Javadoc
+   * Grab the `<library>-<version>-javadoc.jar` from Sonatype or Maven Central Repository
+   * Replace the Javadoc under `docs/docs/api` and commit to `master`
+* Create a new GitHub release for the version using previous versions as a template
+   * Attach the Maven Central Repository artifacts to the release
+      * `<library>-<version>-javadoc.jar`
+      * `<library>-<version>-sources.jar`
+      * `<library>-<version>.aar`
+      * `<library>-<version>.pom`
+      * `<library>-<version>.module`
+   * If the library has an apk, retrieve from the GitHub Actions workflow and attach
+      * `<library>-<version>.apk`
+* Set up the next version
+   * Update the `<name>/build.gradle` next version
+   * Add the next version to `CHANGELOG.md`
+   * Commit to `master`
+   * Merge `master` down to development branch such as `develop`
