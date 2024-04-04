@@ -198,7 +198,7 @@ Recommended steps for releasing an Android Maven repository
       * `<library>-<version>.pom`
       * `<library>-<version>.module`
    * If the library has an apk, retrieve from the GitHub Actions workflow and attach
-      * `<library>-<version>.apk`
+      * `<name>.apk`
 * Set up the next version
    * Update the `<name>/build.gradle` next version
    * Add the next version to `CHANGELOG.md`
