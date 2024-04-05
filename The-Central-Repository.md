@@ -152,6 +152,7 @@ Recommended steps for releasing a Java Maven repository
 * Update the Javadoc
    * Grab the `<library>-<version>-javadoc.jar` from the deploy build or Maven Central Repository
    * Replace the Javadoc under `docs/docs/api` and commit to `master`
+      * `jar -xvf <library>-<version>-javadoc.jar`
 * Create a new GitHub release for the version using previous versions as a template
    * Attach the Maven Central Repository artifacts to the release
       * `<library>-<version>-javadoc.jar`
@@ -190,6 +191,7 @@ Recommended steps for releasing an Android Maven repository
 * Update the Javadoc
    * Grab the `<library>-<version>-javadoc.jar` from Sonatype or Maven Central Repository
    * Replace the Javadoc under `docs/docs/api` and commit to `master`
+      * `jar -xvf <library>-<version>-javadoc.jar`
 * Create a new GitHub release for the version using previous versions as a template
    * Attach the Maven Central Repository artifacts to the release
       * `<library>-<version>-javadoc.jar`
