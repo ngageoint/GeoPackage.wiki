@@ -59,3 +59,47 @@ pod spec lint [name].podspec --verbose --use-libraries --allow-warnings
 <p>Change your podspec here:<br></p><pre>./cocoadocs.org/activity/cocoadocs_specs/Specs/[pod]/[version]/[pod].podspec.json
 </pre><br>And run by skipping fetch specs:<br><pre>bundle exec ./cocoadocs.rb preview [pod] [branch] --verbose --skip-fetch-specs
 </pre><p></p>
+
+<a name="iOS-Libraries"></a>
+<h2>iOS Libraries<a href="https://redmine.devops.geointservices.io/projects/mobile-apps/wiki/CocoaPods#iOS-Libraries" class="wiki-anchor"></a></h2>
+
+Recommended steps for releasing an iOS CocoaPods repository
+
+* Update any dependencies needed in `Podfile` and `<name>.podspec`
+* Update `CHANGELOG.md` with release version, URL, date, and changes made
+* Update `README.md` with new release version
+* Clean the project
+   * `rm -rf Pods/`
+   * `rm -rf <name>.xcworkspace/`
+   * `rm  Podfile.lock`
+* Build the project
+   * `pod install`
+* Open the project
+   * `open <name>.xcworkspace/`
+* Verify the project builds with acceptable warnings and run the tests
+* Most projects have a `docs/release.txt` file with the following build, test, and release commands
+* Verify Xcode command build and tests
+   * `xcodebuild -workspace '<name>.xcworkspace' -scheme <name> build`
+   * `xcodebuild test -workspace '<name>.xcworkspace' -scheme <name> -destination 'platform=iOS Simulator,name=iPhone 15'`
+* Local Lint
+   * `pod lib lint <name>.podspec`
+* Update the doc
+   * Remove the existing documentation at `docs/docs/api`
+   * Update with the new release version and copy the documentation command
+      * Objective-C: `docs/jazzy.txt`
+      * Swift: `docs/swift-doc.txt`
+   * Run the command from the top level project directory
+* Commit all changes to sub branch (such as `develop`)
+* Verify GitHub Actions workflows pass for sub branch
+* Merge sub branch to `master` branch
+* Verify GitHub Actions workflows pass for `master` branch
+* Create a new GitHub release for the version using previous versions as a template
+* Release Lint
+   * `pod spec lint <name>.podspec`
+* Publish the library
+   * `pod trunk push <name>.podspec`
+* Set up the next version
+   * Update the `<name>.podspec` next version
+   * Add the next version to `CHANGELOG.md`
+   * Commit to `master`
+   * Merge `master` down to development branch such as `develop`
