@@ -28,7 +28,11 @@ pod spec lint [name].podspec --verbose --use-libraries --allow-warnings
 <p>Deploy to trunk:<br></p><pre>pod trunk push [name].podspec
 </pre><br>or if you have warnings that are OK:<br><pre>pod trunk push [name].podspec --allow-warnings
 </pre><br>or if you need to use static libraries:<br><pre>pod trunk push [name].podspec --use-libraries --allow-warnings
-</pre><br>Add another contributor:<br><pre>pod trunk add-owner [pod name] [email]@[address].com
+</pre><br>Add another owner / contributor:<br><pre>pod trunk add-owner [pod name] [email]@[address].com
+</pre><p></p>
+</pre><br>See pod info including owners:<br><pre>pod trunk info [pod name]
+</pre><p></p>
+</pre><br>Remove a contributor:<br><pre>pod trunk remove-owner [pod name] [email]@[address].com
 </pre><p></p>
 
 <h2>Debugging<a href="https://redmine.devops.geointservices.io/projects/mobile-apps/wiki/CocoaPods#Debugging" class="wiki-anchor"></a></h2>
