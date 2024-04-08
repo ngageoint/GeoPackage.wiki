@@ -73,6 +73,7 @@ Recommended steps for releasing an iOS CocoaPods repository
    * `rm -rf <name>.xcworkspace/`
    * `rm  Podfile.lock`
 * Build the project
+   * `pod repo update`
    * `pod install`
 * Open the project
    * `open <name>.xcworkspace/`
