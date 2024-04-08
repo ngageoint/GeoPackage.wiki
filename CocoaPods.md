@@ -83,7 +83,8 @@ Recommended steps for releasing an iOS CocoaPods repository
    * `xcodebuild -workspace '<name>.xcworkspace' -scheme <name> build`
    * `xcodebuild test -workspace '<name>.xcworkspace' -scheme <name> -destination 'platform=iOS Simulator,name=iPhone 15'`
 * Local Lint
-   * `pod lib lint <name>.podspec`
+   * Objective-C: `pod lib lint <name>.podspec`
+   * Swift: `pod lib lint <name>.podspec --swift-version=5 [--use-static-frameworks]`
 * Update the doc
    * Remove the existing documentation at `docs/docs/api`
    * Update with the new release version and copy the documentation command
@@ -96,9 +97,11 @@ Recommended steps for releasing an iOS CocoaPods repository
 * Verify GitHub Actions workflows pass for `master` branch
 * Create a new GitHub release for the version using previous versions as a template
 * Release Lint
-   * `pod spec lint <name>.podspec`
+   * Objective-C: `pod spec lint <name>.podspec`
+   * Swift: `pod spec lint <name>.podspec --swift-version=5 [--use-static-frameworks]`
 * Publish the library
-   * `pod trunk push <name>.podspec`
+   * Objective-C: `pod trunk push <name>.podspec`
+   * Swift: `pod trunk push <name>.podspec --swift-version=5`
 * Set up the next version
    * Update the `<name>.podspec` next version
    * Add the next version to `CHANGELOG.md`
