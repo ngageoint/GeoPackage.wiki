@@ -32,6 +32,7 @@ pod spec lint [name].podspec --verbose --use-libraries --allow-warnings
 </pre><p></p>
 </pre><br>See pod info including owners:<br><pre>pod trunk info [pod name]
 </pre><p></p>
+</pre><br>List your sessions and pods:<br><pre>pod trunk me
 </pre><br>Remove a contributor:<br><pre>pod trunk remove-owner [pod name] [email]@[address].com
 </pre><p></p>
 
